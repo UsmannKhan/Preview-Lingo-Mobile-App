@@ -1,6 +1,6 @@
 # Lingo: A Mobile Language-Learning App
 
-*A React Native app built around a question that ended up shaping the whole project: when does AI help, and when does it just get in the way?*
+*A React Native app built around the thinking that the best way to learn a language is to converse in it.*
 
 ---
 
