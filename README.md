@@ -54,7 +54,7 @@ This was the project's central design call. Pure AI gave more flexibility but wo
 
 ![Lingo's AI chat screen showing a restaurant scenario in Spanish, with a grammar tip callout and quick reply suggestions](./lingo-chat-screen.png)
 
-*The chat screen in action. Translation box under each AI message, a grammar tip when the user makes a mistake (here, suggesting "reserva" as more natural than "reservación" in Spain), and three quick replies along the bottom for beginners who don't know what to type yet. All of it comes back from Gemini as structured JSON.*
+*The chat screen in action. Translation box under each AI message, a grammar tip when the user makes a mistake (here, suggesting "reserva" as more natural than "reservación" in Spain), audio output by holding on a message, and three quick replies along the bottom for beginners who don't know what to type yet. All of it comes back from Gemini as structured JSON.*
 
 **Multi-language support was baked in from the start.** Flashcard data, chat opening messages, system prompts, and text-to-speech configurations are all keyed by language. Adding French and German after Spanish needed only new data files, no code changes.
 
